@@ -14,6 +14,5 @@ Passionate about Python and Web Development Python | SQL | HTML | UIUX Learning 
 
 
 ---
-[![](https://komarev.com/ghpvc/?username=TanayGorad&icon=0&color=0)](https://visitcount.itsvg.in)
+![](https://komarev.com/ghpvc/?username=TanayGorad&color=blue)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
